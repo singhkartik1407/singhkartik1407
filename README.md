@@ -5,16 +5,6 @@
 <h1 align="center">I'm Kartik, and I build full-stack and data-driven apps 💻</h1>
 
 <p align="center">
-  <b>Let's connect and have a chat! 💬</b>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kartiksingh1407/">
-    <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="Kartik on LinkedIn" title="LinkedIn"/>
-  </a>
-</p>
-
-<p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated programmer at a computer" width="420"/>
 </p>
 
