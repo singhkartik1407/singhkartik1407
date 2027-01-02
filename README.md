@@ -70,7 +70,7 @@ hackathons_and_challenges:
 | [**FireScope**](https://github.com/singhkartik1407/Nasa-Space-App-Challenge) | Maps and compares about 9.95 million MODIS and VIIRS fire observations across India | Python, FastAPI, DuckDB, React |
 | [**Brightloop**](https://github.com/singhkartik1407/Brightloop) | Runs a subscription business, from products and plans to invoices, payments and revenue | Python, FastAPI, PostgreSQL, React |
 | [**City-Wide AI Traffic Intelligence**](https://github.com/singhkartik1407/SIH2k26) | Reads plates across simulated cameras, tracks vehicle routes and raises alerts | Python, PyTorch, PostGIS, React |
-| [**SkillForge AI**](https://github.com/singhkartik1407/skillforge-ai) | Vibethon hackathon project ([live demo](https://skillforge-ai-pi.vercel.app)) | Next.js, TypeScript, Supabase |
+| [**Prepstorey**](https://github.com/singhkartik1407/prepstorey) | Practice for job tests and interviews: coding in four languages, aptitude and communication ([live site](https://prepstorey.vercel.app)) | Next.js, TypeScript, Supabase, Three.js, Docker |
 | [**GuideX**](https://github.com/singhkartik1407/GuideX) | Helps students find careers, government colleges and scholarships | Next.js, TypeScript, Tailwind CSS |
 
 <p align="center">
